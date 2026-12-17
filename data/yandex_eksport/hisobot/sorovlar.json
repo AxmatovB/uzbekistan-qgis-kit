@@ -1,0 +1,1865 @@
+[
+  {
+    "query": "улицы Бектемирский район Toshkent shahri Узбекистан",
+    "candidates": 2,
+    "accepted": 1,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Чиланзарский район Toshkent shahri Узбекистан",
+    "candidates": 10,
+    "accepted": 9,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Мирабадский район Toshkent shahri Узбекистан",
+    "candidates": 2,
+    "accepted": 0,
+    "duplicates": 1,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Мирзо-Улугбекский район Toshkent shahri Узбекистан",
+    "candidates": 24,
+    "accepted": 6,
+    "duplicates": 0,
+    "rejected": {
+      "not_street_title": 5,
+      "not_line_or_invalid": 13
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Алмазарский район Toshkent shahri Узбекистан",
+    "candidates": 24,
+    "accepted": 0,
+    "duplicates": 6,
+    "rejected": {
+      "not_street_title": 5,
+      "not_line_or_invalid": 13
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Сергелийский район Toshkent shahri Узбекистан",
+    "candidates": 17,
+    "accepted": 8,
+    "duplicates": 9,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Шайхантахурский район Toshkent shahri Узбекистан",
+    "candidates": 24,
+    "accepted": 0,
+    "duplicates": 6,
+    "rejected": {
+      "not_street_title": 5,
+      "not_line_or_invalid": 13
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Учтепинский район Toshkent shahri Узбекистан",
+    "candidates": 24,
+    "accepted": 0,
+    "duplicates": 6,
+    "rejected": {
+      "not_street_title": 5,
+      "not_line_or_invalid": 13
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Яккасарайский район Toshkent shahri Узбекистан",
+    "candidates": 24,
+    "accepted": 0,
+    "duplicates": 6,
+    "rejected": {
+      "not_street_title": 5,
+      "not_line_or_invalid": 13
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Новый Ташкентский район Toshkent shahri Узбекистан",
+    "candidates": 21,
+    "accepted": 1,
+    "duplicates": 18,
+    "rejected": {
+      "not_line_or_invalid": 2
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Янгихаётский район Toshkent shahri Узбекистан",
+    "candidates": 20,
+    "accepted": 0,
+    "duplicates": 19,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Яшнабадский район Toshkent shahri Узбекистан",
+    "candidates": 2,
+    "accepted": 0,
+    "duplicates": 1,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Юнусабадский район Toshkent shahri Узбекистан",
+    "candidates": 24,
+    "accepted": 0,
+    "duplicates": 6,
+    "rejected": {
+      "not_street_title": 5,
+      "not_line_or_invalid": 13
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Ташкент Toshkent shahri Узбекистан",
+    "candidates": 19,
+    "accepted": 0,
+    "duplicates": 19,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Амударьинский район Qoraqalpog'iston Respublikasi Узбекистан",
+    "candidates": 2,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 2
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Берунийский район Qoraqalpog'iston Respublikasi Узбекистан",
+    "candidates": 2,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 2
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Бозатаусский район Qoraqalpog'iston Respublikasi Узбекистан",
+    "candidates": 2,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 2
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Чимбайский район Qoraqalpog'iston Respublikasi Узбекистан",
+    "candidates": 2,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 2
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Элликкалинский район Qoraqalpog'iston Respublikasi Узбекистан",
+    "candidates": 2,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 2
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Кегейлийский район Qoraqalpog'iston Respublikasi Узбекистан",
+    "candidates": 2,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 2
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Муйнакский район Qoraqalpog'iston Respublikasi Узбекистан",
+    "candidates": 2,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 2
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Нукусский район Qoraqalpog'iston Respublikasi Узбекистан",
+    "candidates": 2,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 2
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Канлыкульский район Qoraqalpog'iston Respublikasi Узбекистан",
+    "candidates": 2,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 2
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Кунградский район Qoraqalpog'iston Respublikasi Узбекистан",
+    "candidates": 2,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 2
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Караузякский район Qoraqalpog'iston Respublikasi Узбекистан",
+    "candidates": 2,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 2
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Шуманайский район Qoraqalpog'iston Respublikasi Узбекистан",
+    "candidates": 2,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 2
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Тахиаташский район Qoraqalpog'iston Respublikasi Узбекистан",
+    "candidates": 2,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 2
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Тахтакупырский район Qoraqalpog'iston Respublikasi Узбекистан",
+    "candidates": 2,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 2
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Турткульский район Qoraqalpog'iston Respublikasi Узбекистан",
+    "candidates": 2,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 2
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Ходжейлийский район Qoraqalpog'iston Respublikasi Узбекистан",
+    "candidates": 2,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 2
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Нукус Qoraqalpog'iston Respublikasi Узбекистан",
+    "candidates": 19,
+    "accepted": 9,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 9,
+      "not_street_title": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Андижанский район Andijon viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Асакинский район Andijon viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Балыкчинский район Andijon viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Бустанский район Andijon viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Булакбашинский район Andijon viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Избасканский район Andijon viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Джалакудукский район Andijon viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Мархаматский район Andijon viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Алтынкульский район Andijon viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Пахтаабадский район Andijon viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Кургантепинский район Andijon viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Шахриханский район Andijon viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Улугнорский район Andijon viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Ходжаабадский район Andijon viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Андижан Andijon viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Ханабад Andijon viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Бухарский район Buxoro viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Гиждуванский район Buxoro viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Жондорский район Buxoro viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Каганский район Buxoro viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Алатский район Buxoro viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Пешкунский район Buxoro viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Каракульский район Buxoro viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Караулбазарский район Buxoro viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Ромитанский район Buxoro viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Шафирканский район Buxoro viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Вабкентский район Buxoro viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Бухара Buxoro viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Каган Buxoro viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Арнасайский район Jizzax viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Бахмальский район Jizzax viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Дустликский район Jizzax viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Фаришский район Jizzax viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Галляаральский район Jizzax viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Мирзачульский район Jizzax viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Пахтакорский район Jizzax viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Шараф-Рашидовский район Jizzax viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Янгиабадский район Jizzax viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Зафарабадский район Jizzax viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Зарбдарский район Jizzax viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Зааминский район Jizzax viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Джизак Jizzax viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Чиракчинский район Qashqadaryo viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Дехканабадский район Qashqadaryo viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Гузарский район Qashqadaryo viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Касбийский район Qashqadaryo viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Китабский район Qashqadaryo viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Кукдалинский район Qashqadaryo viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Касанский район Qashqadaryo viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Миришкорский район Qashqadaryo viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Мубарекский район Qashqadaryo viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Нишанский район Qashqadaryo viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Камашинский район Qashqadaryo viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Каршинский район Qashqadaryo viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Шахрисабзский район Qashqadaryo viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Яккабагский район Qashqadaryo viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Карши Qashqadaryo viloyati Узбекистан",
+    "candidates": 7,
+    "accepted": 4,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 3
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Шахрисабз Qashqadaryo viloyati Узбекистан",
+    "candidates": 2,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 2
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы город Газган Navoiy viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 1,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Карманинский район Navoiy viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Канимехский район Navoiy viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Навбахорский район Navoiy viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Нуратинский район Navoiy viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Кызылтепинский район Navoiy viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Тамдынский район Navoiy viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Учкудукский район Navoiy viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Хатырчинский район Navoiy viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Навои Navoiy viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Зарафшан Navoiy viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Чартакский район Namangan viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Чустский район Namangan viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Давлатабадский район Namangan viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Касансайский район Namangan viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Мингбулакский район Namangan viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Наманганский район Namangan viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Нарынский район Namangan viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Папский район Namangan viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Туракурганский район Namangan viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Учкурганский район Namangan viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Уйчинский район Namangan viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Янги-Наманганский район Namangan viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Янгикурганский район Namangan viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Наманган Namangan viloyati Узбекистан",
+    "candidates": 25,
+    "accepted": 24,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Булунгурский район Samarqand viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Иштыханский район Samarqand viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Джамбайский район Samarqand viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Каттакурганский район Samarqand viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Нарпайский район Samarqand viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Нурабадский район Samarqand viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Акдарьинский район Samarqand viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Пастдаргомский район Samarqand viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Пахтачийский район Samarqand viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Пайарыкский район Samarqand viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Кошрабадский район Samarqand viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Самаркандский район Samarqand viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Тайлакский район Samarqand viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Ургутский район Samarqand viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Каттакурган Samarqand viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Самарканд Samarqand viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Ангорский район Surxondaryo viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Бандихонский район Surxondaryo viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Байсунский район Surxondaryo viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Денауский район Surxondaryo viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Джаркурганский район Surxondaryo viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Музрабадский район Surxondaryo viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Алтынсайский район Surxondaryo viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Кизирикский район Surxondaryo viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Кумкурганский район Surxondaryo viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Сариасийский район Surxondaryo viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Шерабадский район Surxondaryo viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Шурчинский район Surxondaryo viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Термезский район Surxondaryo viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Узунский район Surxondaryo viloyati Узбекистан",
+    "candidates": 1,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 1
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Термез Surxondaryo viloyati Узбекистан",
+    "candidates": 3,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 3
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Баяутский район Sirdaryo viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Гулистанский район Sirdaryo viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Мирзаабадский район Sirdaryo viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Акалтынский район Sirdaryo viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Сардобский район Sirdaryo viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Сайхунабадский район Sirdaryo viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Сырдарьинский район Sirdaryo viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Хавастский район Sirdaryo viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Бахт Sirdaryo viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Гулистан Sirdaryo viloyati Узбекистан",
+    "candidates": 2,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {
+      "not_line_or_invalid": 2
+    },
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Ширин Sirdaryo viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Янгиер Sirdaryo viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Бекабадский район Toshkent viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Букинский район Toshkent viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Бостанлыкский район Toshkent viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Чиназский район Toshkent viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Уртачирчикский район Toshkent viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Ахангаранский район Toshkent viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Аккурганский район Toshkent viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Паркентский район Toshkent viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Пскентский район Toshkent viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Кибрайский район Toshkent viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Куйичирчикский район Toshkent viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Ташкентский район Toshkent viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Янгиюльский район Toshkent viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Юкарычирчикский район Toshkent viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Зангиатинский район Toshkent viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Ангрен Toshkent viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Бекабад Toshkent viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Чирчик Toshkent viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Нурафшон Toshkent viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Ахангаран Toshkent viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Алмалык Toshkent viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Янгиюль Toshkent viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Бешарыкский район Farg'ona viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Багдадский район Farg'ona viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Бувайдинский район Farg'ona viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Дангаринский район Farg'ona viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Ферганский район Farg'ona viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Фуркатский район Farg'ona viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Узбекистанский район Farg'ona viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Алтыарыкский район Farg'ona viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Куштепинский район Farg'ona viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Кувинский район Farg'ona viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Риштанский район Farg'ona viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Сохский район Farg'ona viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Ташлакский район Farg'ona viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Учкуприкский район Farg'ona viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Язъяванский район Farg'ona viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Фергана Farg'ona viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Маргилан Farg'ona viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Коканд Farg'ona viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Кувасай Farg'ona viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Багатский район Xorazm viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Гурленский район Xorazm viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Кошкупырский район Xorazm viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Шаватский район Xorazm viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Тупроккалинский район Xorazm viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Ургенчский район Xorazm viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Хазараспский район Xorazm viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Хивинский район Xorazm viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Ханкинский район Xorazm viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Янгиарыкский район Xorazm viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Янгибазарский район Xorazm viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Ургенч Xorazm viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  },
+  {
+    "query": "улицы Хива Xorazm viloyati Узбекистан",
+    "candidates": 0,
+    "accepted": 0,
+    "duplicates": 0,
+    "rejected": {},
+    "geometry_conflicts": 0
+  }
+]

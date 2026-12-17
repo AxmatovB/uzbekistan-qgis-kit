@@ -1,0 +1,3 @@
+# Необязательно: население по районам из растра WorldPop GeoTIFF
+-r requirements.txt
+rasterio>=1.3

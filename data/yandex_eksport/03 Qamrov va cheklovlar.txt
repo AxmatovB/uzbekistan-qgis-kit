@@ -1,0 +1,30 @@
+YANDEX KOCHALAR EKSPORTI — QISMAN QAMROV
+Boshlangan: 2026-12-14T05:20:16.609Z
+Tayyorlangan: 2026-12-14T13:18:51.004Z
+Holat: done
+Sorovlar: 211 / 211
+Asl chegaralar: 211
+Unikal kocha obyektlari: 62
+Ajratilgan takrorlar: 98
+Xato: yoq
+
+MUHIM CHEKLOVLAR
+- Bu butun Ozbekiston kochalarining toliq royxati EMAS.
+- Qidiruv natijalari cheklangan, reytingli va vaqt/joyga bogliq; barcha natijalar sahifalanmaydi.
+- Faqat LineString/MultiLineString va kochaga mos nomli obyektlar qabul qilinadi.
+- Hudud tekshiruvi: chiziq berilgan 211 poligondan kamida biri bilan kesishishi kerak.
+- Kesishish tegishlilikni mutlaq isbotlamaydi; chegaraga tegadigan yoki bir necha hududdan otuvchi yollar bir nechta faylda korinishi mumkin.
+- Chiziq kesilmaydi: manbadagi geometriya saqlanadi; outside_vertex_count tashqaridagi uchlarni korsatadi, toliq containment kafolati emas.
+- 211 chegara haqiqiy yoki yangiligi mustaqil tasdiqlanmagan; ular foydalanuvchi bergan holatda saqlangan.
+- Takror: bir xil Yandex ID; yoki bir xil nom va aynan teng geometriya (teskari yonalish ham hisoblanadi). Yaqin/oxshash yollar birlashtirilmaydi.
+- Bir IDda farqli geometriya kelsa birinchisi saqlanadi va geometry_conflict belgilanadi.
+- Kocha nomlari tarjima qilinmaydi, koordinatalar yaxlitlanmaydi.
+- Binolar, uy raqamlari, daraxtlar va suvlar bu versiyaga kiritilmagan.
+- Asl faylda yoq mamlakat/viloyat poligonlari yasalmaydi.
+- CAPTCHA, HTTP xato yoki sahifa formati ozgarsa ish toxtaydi; cheklovlar chetlab otilmaydi.
+- Sahifani yopish/yangilash bajarilayotgan sorovni toxtatadi; oxirgi muvaffaqiyatli checkpointdan Davom ettirish mumkin.
+- Brauzer sessiyasi faqat shu Yandex domeniga sorov yuborish uchun ishlatiladi; cookie/token/HTML eksport qilinmaydi.
+- Maqbul litsenziya va ruxsat doirasida foydalaning.
+
+BATAFSIL SOROV NATIJALARI
+Hisobot/sorovlar.json faylida.

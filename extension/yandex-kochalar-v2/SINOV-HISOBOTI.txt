@@ -1,0 +1,27 @@
+SINOV HISOBOTI — 2026-12-14T05:07:58.952Z
+
+4 JavaScript faylida sintaksis tekshirildi.
+12 mahalliy sinov: ichki chiziq, kesuvchi chiziq, tashqari chiziq, poligon teshigi, chegaraga tegish, notogri koordinata, teskari chiziq takrori, state parser, CAPTCHAda toxtash, asl 211 chegara saqlanishi, hududga boglash, kocha bolmagan nomni rad etish.
+
+HAQIQIY MANBA SINOVI
+Bitta Yandex qidiruvi: улица Амира Темура Ташкент Узбекистан
+{
+  "candidates": 25,
+  "accepted": 25,
+  "duplicates": 0,
+  "rejected": {},
+  "boundaries": 211,
+  "total": 236
+}
+
+BOSHQARUV OQIMI — TAQLIDIY BRAUZER MUHITI
+Haqiqiy namunadagi 25 geometriya ikki sorovga berildi: 25 unikal, 25 takror, 2/2 sorov.
+ZIP yaratish muvaffaqiyatli: 442 fayl.
+ZIPdan asl chegaralar deep-equality bilan solishtirildi: aynan teng.
+Umumiy GeoJSON: 236 obyekt; coverage_complete=false.
+Hududlar papkalari borligi va ZIP markaziy katalogi tekshirildi.
+
+SINOV CHEGARASI
+Kengaytma brauzerga ornatilmadi; popup, chrome.storage kvotasi, brauzer yuklama siyosati va 211 sorovli uzoq ish jonli rejimda tekshirilmagan.
+Butun mamlakat boyicha ommaviy yigish bajarilmadi.
+Namuna fayllari bitta qidiruv natijasi, toliq royxat emas.
